@@ -61,8 +61,8 @@ The workbook is structured around **5 core relational tables** covering Hollywoo
 ---
 
 ## 💡 Key Analytical Insights Explored
-* **Currency & Unit Standardization:** Accurately comparing Bollywood blockbusters reported in **Billions of INR** (e.g., *RRR*, *K.G.F: Chapter 2*) against Hollywood releases reported in **Millions of USD** (e.g., *Avatar*, *Avengers: Endgame*).
-* **Studio & Franchise Performance:** Evaluating average IMDb ratings versus box office returns across major studios like **Marvel Studios**, **Warner Bros. Pictures**, **Vinod Chopra Films**, and **Dharma Productions**.
+* **Currency & Unit Standardization:** Accurately comparing Bollywood blockbusters reported in Billions of INR (e.g., *RRR*, *K.G.F: Chapter 2*) against Hollywood releases reported in Millions of USD (e.g., *Avatar*, *Avengers: Endgame*).
+* **Studio & Franchise Performance:** Evaluating average IMDb ratings versus box office returns across major studios like Marvel Studios, Warner Bros. Pictures, Vinod Chopra Films, and Dharma Productions.
 * **Actor Filmography & ROI:** Tracking multi-film appearances (e.g., Chris Hemsworth, Aamir Khan, Shah Rukh Khan, Robert Downey Jr.) and their cumulative box office impact.
 
 ---
